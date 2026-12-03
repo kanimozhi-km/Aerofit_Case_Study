@@ -5,8 +5,8 @@ Create comprehensive customer profiles for each AeroFit treadmill product throug
 
 
 ## 📝 Project Report
-- You can access the complete project python file here - [Python]
-- You can access the complete project in pdf format here - [Report]
+- You can access the complete project python file here - [Python](https://github.com/kanimozhi-km/Aerofit_Case_Study/blob/a08dc8629aff096ca36abccee83ab2b06d5b9bf8/Business_Case_Aerofit_Case_Study.ipynb)
+- You can access the complete project in pdf format here - [Report](https://kanimozhi-km.github.io/Aerofit_Case_Study/BusinessCase-Aerofit.pdf)
 ## 📚 About Data
 The company collected the data on individuals who purchased a treadmill from the AeroFit stores during `three months`.The data is available in a single csv file 
 
